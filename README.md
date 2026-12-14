@@ -1,5 +1,9 @@
-### Hello! 👋
+# Niclas Spreng
 
-My name is Niclas and I am a DevOps Engineer and computer science student with a passion for Ansible, Docker, Kubernetes, CI/CD and Raspberry Pi's. Most of my projects are hosted under the organization [LeberkasLabs](https://github.com/leberkaslabs) - feel free to check them out and explore what we're building!
+I'm a platform engineer and student and have been working in IT since 2017. What interests me most is infrastructure automation. I mainly work with Ansible, Terraform, Docker, Kubernetes and CI/CD.
 
-**"Avoid the Gates of Hell. Use Linux."**
+## HomeLab
+
+Most of my projects live in the LeberkasLabs organization. The code is primarily for my HomeLab. I share it here because others might find it useful too.
+
+More at [LeberkasLabs](https://github.com/leberkaslabs).
